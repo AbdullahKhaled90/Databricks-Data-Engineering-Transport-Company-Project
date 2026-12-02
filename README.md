@@ -6,7 +6,6 @@ The scenario: a transport company receives a new file of trip records every day.
 
 The project was built step by step alongside my preparation for the **Databricks Certified Data Engineer Associate** exam, so every feature on the exam guide is applied to one realistic use case instead of isolated examples.
 
-![Dashboard](images/dashboard.png)
 
 ---
 
