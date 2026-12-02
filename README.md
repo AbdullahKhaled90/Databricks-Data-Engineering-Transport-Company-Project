@@ -158,6 +158,4 @@ The pipeline is parameterized through pipeline configuration (`${landing_path}`)
 
 ## Author
 
-**Abdullah Alahmri** — Data Engineer based in Riyadh, Saudi Arabia
-
-[LinkedIn](https://www.linkedin.com/in/your-profile)
+**Abdullah Alahmri**  Data Engineer based in Riyadh, Saudi Arabia
